@@ -26,4 +26,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: YOUR_DOCKER_USERNAME/my-automated-app:latest
+          tags: hazemo7/my-automated-app:latest
